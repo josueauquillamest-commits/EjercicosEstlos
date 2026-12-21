@@ -1,14 +1,18 @@
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <View style={styles.perfil}>
-        <Text style={styles.titulo}>MI PERFIL</Text>
+      <Text style={styles.titulo}>
+        Presiona el botón para recibir un saludo
+      </Text>
 
-        <Text style={styles.texto}>Nombre: Josue Auquilla</Text>
-        <Text style={styles.texto}>Curso: Segundo BGU</Text>
-        <Text style={styles.texto}>Especialidad: Desarrollo de Software</Text>
+      <View style={styles.boton}>
+        <Button
+          title="SALUDAR"
+          color="#2563eb"
+          onPress={() => Alert.alert('¡Hola!', 'Bienvenido a mi aplicación')}
+        />
       </View>
     </View>
   );
@@ -23,25 +27,17 @@ const styles = StyleSheet.create({
     padding: 20,
   },
 
-  perfil: {
-    backgroundColor: '#ffffff',
-    padding: 25,
-    borderRadius: 15,
-    borderWidth: 2,
-    borderColor: '#2563eb',
-  },
-
   titulo: {
-    color: '#2563eb',
-    fontSize: 28,
+    color: '#1e3a8a',
+    fontSize: 22,
     fontWeight: 'bold',
     textAlign: 'center',
-    marginBottom: 20,
+    marginBottom: 25,
   },
 
-  texto: {
-    color: '#333333',
-    fontSize: 18,
-    marginBottom: 10,
+  boton: {
+    width: 180,
+    borderRadius: 10,
+    overflow: 'hidden',
   },
 });
