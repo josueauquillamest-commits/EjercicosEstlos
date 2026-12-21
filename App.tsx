@@ -3,30 +3,48 @@ import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>EDUAPP</Text>
-      <Text style={styles.subtitulo}>Menú principal</Text>
+      <Text style={styles.titulo}>Tecnológico Salesiano</Text>
+
+      <Text style={styles.bienvenida}>
+        ¡Bienvenidos a nuestra institución educativa!
+      </Text>
 
       <View style={styles.boton}>
         <Button
-          title="Mis cursos"
+          title="Oferta académica"
           color="#2563eb"
-          onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+          onPress={() =>
+            Alert.alert(
+              'Oferta académica',
+              'Aquí podrás conocer nuestras carreras.'
+            )
+          }
         />
       </View>
 
       <View style={styles.boton}>
         <Button
-          title="Tareas"
+          title="Horarios"
           color="#16a34a"
-          onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+          onPress={() =>
+            Alert.alert(
+              'Horarios',
+              'Aquí podrás consultar los horarios de clases.'
+            )
+          }
         />
       </View>
 
       <View style={styles.boton}>
         <Button
-          title="Perfil"
+          title="Contacto"
           color="#9333ea"
-          onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+          onPress={() =>
+            Alert.alert(
+              'Contacto',
+              'Aquí encontrarás la información de contacto.'
+            )
+          }
         />
       </View>
     </View>
@@ -43,20 +61,22 @@ const styles = StyleSheet.create({
   },
 
   titulo: {
-    fontSize: 32,
+    fontSize: 30,
     fontWeight: 'bold',
     color: '#1e3a8a',
-    marginBottom: 10,
+    textAlign: 'center',
+    marginBottom: 15,
   },
 
-  subtitulo: {
-    fontSize: 20,
+  bienvenida: {
+    fontSize: 18,
     color: '#374151',
+    textAlign: 'center',
     marginBottom: 30,
   },
 
   boton: {
-    width: 200,
+    width: 220,
     marginBottom: 15,
   },
 });
